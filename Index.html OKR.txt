@@ -45,7 +45,7 @@
     src="https://script.google.com/macros/s/AKfycby-rsALZS5D60O1P80MIg-h0UXNTK6YjVpTaMEo97-FDgW5NyLHPSAzNvVKb1LVPBxo7w/exec"
     allow="fullscreen"
     allowfullscreen
-    title="CIPTA RSCM Jakarta">
+    title="OKR RSCM">
   </iframe>
 </body>
 </html>
